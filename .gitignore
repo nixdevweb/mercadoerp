@@ -1,0 +1,16 @@
+```
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# Cookies
+cookies.txt
+cookies2.txt
+```
